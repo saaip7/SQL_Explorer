@@ -1,0 +1,27 @@
+{
+  "name": "sql-explorer-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "test:viewer": "node --test tests/viewer.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "6.0.0",
+    "@fontsource/ibm-plex-sans": "6.0.0",
+    "@xyflow/react": "12.12.1",
+    "elkjs": "0.11.1",
+    "lucide-react": "1.96.0",
+    "monaco-editor": "0.55.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

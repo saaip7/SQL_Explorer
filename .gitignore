@@ -1,0 +1,25 @@
+# Private project scripts/data
+tests/fixtures/private/*
+!tests/fixtures/private/README.md
+
+# .NET / frontend
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/.vite/
+**/TestResults/
+**/coverage/
+*.user
+*.suo
+
+# Build output / local environment
+artifacts/*
+!artifacts/README.md
+.env
+.env.*
+!.env.example
+.vs/
+*.log
+
+*.zip
